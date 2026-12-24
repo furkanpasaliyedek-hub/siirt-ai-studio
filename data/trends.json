@@ -1,0 +1,87 @@
+{
+  "updated_at": "2026-12-24T23:02:24+03:00",
+  "source": "Google Trends Türkiye (RSS)",
+  "status": "ok",
+  "trends": [
+    {
+      "id": "trend-1",
+      "title": "zelal",
+      "traffic": "200+",
+      "category": "Gündem & Viral",
+      "published": "2026-12-24",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+    },
+    {
+      "id": "trend-2",
+      "title": "denetim",
+      "traffic": "200+",
+      "category": "Gündem & Viral",
+      "published": "2026-12-24",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+    },
+    {
+      "id": "trend-3",
+      "title": "beşiktaş puan durumu",
+      "traffic": "200+",
+      "category": "Gündem & Viral",
+      "published": "2026-12-24",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+    },
+    {
+      "id": "trend-4",
+      "title": "sam altman",
+      "traffic": "200+",
+      "category": "Gündem & Viral",
+      "published": "2026-12-24",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+    },
+    {
+      "id": "trend-5",
+      "title": "mükemmel anneler",
+      "traffic": "500+",
+      "category": "Gündem & Viral",
+      "published": "2026-12-24",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+    },
+    {
+      "id": "trend-6",
+      "title": "yenibelde neresi",
+      "traffic": "500+",
+      "category": "Gündem & Viral",
+      "published": "2026-12-24",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+    },
+    {
+      "id": "trend-7",
+      "title": "manisa büyükşehir belediyesi",
+      "traffic": "200+",
+      "category": "Seyahat",
+      "published": "2026-12-24",
+      "siirt_angle": "Siirt'in 6 ilçesini (Kurtalan, Pervari, Şirvan, Eruh, Baykan, Tillo) tanıtan hızlı geçişli rota videosu yap."
+    },
+    {
+      "id": "trend-8",
+      "title": "selma konak",
+      "traffic": "500+",
+      "category": "Gündem & Viral",
+      "published": "2026-12-24",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+    },
+    {
+      "id": "trend-9",
+      "title": "botaş spor",
+      "traffic": "500+",
+      "category": "Spor & Gündem",
+      "published": "2026-12-24",
+      "siirt_angle": "Konuşan Siirt Fıstığı veya Büryan maskotunun yerel şiveyle esprili gündem yorumu olarak kurgula."
+    },
+    {
+      "id": "trend-10",
+      "title": "سيراميكا كليوباترا ضد الأهلي",
+      "traffic": "500+",
+      "category": "Gündem & Viral",
+      "published": "2026-12-24",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#080c14" />
+  <meta name="description" content="Siirt temalı yapay zeka Instagram içerikleri için ücretsiz trend takipçisi, Flux/Veo prompt üreteci ve üretim takip panosu." />
+  <title>Siirt AI Stüdyo — İçerik Fabrikası</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="horizon-glow" aria-hidden="true"></div>
+
+  <!-- Üst Başlık & Masaüstü Navigasyon -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="#F59E0B" stroke-width="1.75" stroke-opacity="0.45"/>
+            <path d="M16 4V11M16 21V28M4 16H11M21 16H28" stroke="#F59E0B" stroke-width="1.75" stroke-linecap="round"/>
+            <circle cx="16" cy="16" r="4.5" fill="#F59E0B"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">Siirt AI Stüdyo</h1>
+          <p class="brand-sub">İçerik Fabrikası &amp; Trend Motoru</p>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Ana menü">
+        <button class="nav-btn active" data-view="studio" id="nav-desktop-studio">
+          <span>Stüdyo &amp; Prompt</span>
+        </button>
+        <button class="nav-btn" data-view="board" id="nav-desktop-board">
+          <span>Üretim Panosu</span>
+          <span class="badge-count" id="board-count-desktop">0</span>
+        </button>
+        <button class="nav-btn" data-view="tools" id="nav-desktop-tools">
+          <span>Araç Merkezi</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== GÖRÜNÜM 1: STÜDYO ==================== -->
+    <section id="view-studio" class="view active" aria-labelledby="studio-heading">
+      <h2 id="studio-heading" class="sr-only">Trend Eşleştirici ve Prompt Üretici</h2>
+
+      <!-- A1) Canlı Trend Akışı -->
+      <section class="panel" aria-labelledby="trends-title">
+        <div class="panel-header">
+          <div>
+            <h3 id="trends-title" class="panel-title">Güncel Türkiye Trendleri</h3>
+            <p class="panel-meta" id="trends-meta">Yükleniyor...</p>
+          </div>
+          <button type="button" class="btn-ghost btn-sm" id="btn-refresh-trends" title="Trendleri yenile">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
+              <polyline points="21 3 21 9 15 9"/>
+            </svg>
+            <span>Yenile</span>
+          </button>
+        </div>
+
+        <div class="trend-strip" id="trend-list" role="listbox" aria-label="Güncel trend başlıkları">
+          <!-- JS tarafından doldurulur -->
+        </div>
+
+        <div class="selected-trend-bar" id="selected-trend-bar" hidden>
+          <div class="selected-trend-info">
+            <span class="label-chip">Aktif Trend</span>
+            <strong id="selected-trend-text"></strong>
+          </div>
+          <button type="button" class="btn-link" id="btn-clear-trend">Kaldır</button>
+        </div>
+      </section>
+
+      <!-- A2) Siirt Unsuru Seçici -->
+      <section class="panel" aria-labelledby="siirt-title">
+        <div class="panel-header">
+          <div>
+            <h3 id="siirt-title" class="panel-title">1. Siirt Unsurunu Seç</h3>
+            <p class="panel-meta">Görsel ve senaryonun yerel odak noktası</p>
+          </div>
+        </div>
+
+        <div class="selector-grid" id="siirt-grid" role="radiogroup" aria-label="Siirt unsurları">
+          <!-- JS tarafından doldurulur -->
+        </div>
+
+        <!-- İlçeler alt seçicisi -->
+        <div class="district-picker" id="district-picker" hidden>
+          <p class="district-label">İlçe odağını daralt (isteğe bağlı):</p>
+          <div class="chip-row" id="district-chips">
+            <!-- JS tarafından doldurulur -->
+          </div>
+        </div>
+      </section>
+
+      <!-- A3) AI & Sosyal Medya Stili Seçici -->
+      <section class="panel" aria-labelledby="style-title">
+        <div class="panel-header">
+          <div>
+            <h3 id="style-title" class="panel-title">2. AI &amp; Viral Stilini Seç</h3>
+            <p class="panel-meta">Estetik dil, kamera atmosferi ve kurgu tonu</p>
+          </div>
+        </div>
+
+        <div class="selector-grid" id="style-grid" role="radiogroup" aria-label="Yapay zeka stilleri">
+          <!-- JS tarafından doldurulur -->
+        </div>
+      </section>
+
+      <!-- B) Hazır Prompt & Senaryo Üretici -->
+      <section class="panel output-panel" id="prompt-output-section" aria-labelledby="output-title">
+        <div class="panel-header output-header">
+          <div>
+            <h3 id="output-title" class="panel-title">3. Hazır Üretim Paketi</h3>
+            <p class="panel-meta" id="combo-summary">Seçiminize göre anında üretildi</p>
+          </div>
+          <div class="output-actions">
+            <button type="button" class="btn-secondary btn-sm" id="btn-copy-all">
+              Tümünü Kopyala
+            </button>
+            <button type="button" class="btn-primary btn-sm" id="btn-save-to-board">
+              + Panoya Ekle
+            </button>
+          </div>
+        </div>
+
+        <div class="prompt-cards">
+          <!-- 1. Görsel Promptu -->
+          <article class="prompt-card">
+            <div class="prompt-card-head">
+              <div>
+                <span class="tag-pill">ComfyUI / Flux / Gemini Ultra</span>
+                <h4 class="prompt-card-title">Görsel Promptu (İngilizce)</h4>
+              </div>
+              <button type="button" class="btn-copy" data-copy-target="out-image-prompt" id="copy-image-btn">
+                Kopyala
+              </button>
+            </div>
+            <pre class="code-box" id="out-image-prompt"></pre>
+          </article>
+
+          <!-- 2. Video Hareket Promptu -->
+          <article class="prompt-card">
+            <div class="prompt-card-head">
+              <div>
+                <span class="tag-pill">Kling AI / Google Flow / Veo</span>
+                <h4 class="prompt-card-title">Video Hareket Promptu (İngilizce)</h4>
+              </div>
+              <button type="button" class="btn-copy" data-copy-target="out-video-prompt" id="copy-video-btn">
+                Kopyala
+              </button>
+            </div>
+            <pre class="code-box" id="out-video-prompt"></pre>
+          </article>
+
+          <!-- 3. Instagram Paketi -->
+          <article class="prompt-card prompt-card-wide">
+            <div class="prompt-card-head">
+              <div>
+                <span class="tag-pill">Reels Hook + Açıklama + Hashtag</span>
+                <h4 class="prompt-card-title">Instagram Paketi (Türkçe)</h4>
+              </div>
+              <button type="button" class="btn-copy" data-copy-target="out-ig-package" id="copy-ig-btn">
+                Kopyala
+              </button>
+            </div>
+            <div class="ig-package-box" id="out-ig-package"></div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== GÖRÜNÜM 2: ÜRETİM PANOSU ==================== -->
+    <section id="view-board" class="view" aria-labelledby="board-heading">
+      <div class="board-top">
+        <div>
+          <h2 id="board-heading" class="section-heading">Üretim Takip Panosu</h2>
+          <p class="panel-meta">Tarayıcı hafızasında (LocalStorage) güvenle saklanır.</p>
+        </div>
+        <button type="button" class="btn-primary btn-sm" id="btn-open-quick-add">+ Yeni Fikir Ekle</button>
+      </div>
+
+      <!-- Hızlı Fikir Ekleme Formu -->
+      <form class="quick-add-form panel" id="quick-add-form" hidden>
+        <div class="form-row">
+          <label for="quick-title" class="form-label">İçerik Başlığı</label>
+          <input type="text" id="quick-title" class="input-field" placeholder="Örn: Tillo Işık Hadisesi — Cyberpunk 2077" required />
+        </div>
+        <div class="form-row-inline">
+          <div class="form-row">
+            <label for="quick-stage" class="form-label">Başlangıç Aşaması</label>
+            <select id="quick-stage" class="input-field">
+              <option value="Fikir">Fikir</option>
+              <option value="Prompt Hazır">Prompt Hazır</option>
+              <option value="Görsel/Video Üretildi">Görsel/Video Üretildi</option>
+              <option value="Paylaşıldı">Paylaşıldı</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="quick-note" class="form-label">Kısa Not</label>
+            <input type="text" id="quick-note" class="input-field" placeholder="Örn: 9:16 Reels, 8 saniye" />
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn-ghost btn-sm" id="btn-cancel-quick-add">Vazgeç</button>
+          <button type="submit" class="btn-primary btn-sm">Panoya Kaydet</button>
+        </div>
+      </form>
+
+      <!-- Mobil Aşama Filtresi -->
+      <div class="stage-filter-bar" id="stage-filter-bar" role="tablist" aria-label="Pano aşama filtresi">
+        <button class="filter-chip active" data-stage="ALL">Tümü</button>
+        <button class="filter-chip" data-stage="Fikir">Fikir</button>
+        <button class="filter-chip" data-stage="Prompt Hazır">Prompt Hazır</button>
+        <button class="filter-chip" data-stage="Görsel/Video Üretildi">Üretildi</button>
+        <button class="filter-chip" data-stage="Paylaşıldı">Paylaşıldı</button>
+      </div>
+
+      <!-- Kanban Sütunları -->
+      <div class="kanban-grid" id="kanban-grid">
+        <!-- JS tarafından doldurulur -->
+      </div>
+    </section>
+
+    <!-- ==================== GÖRÜNÜM 3: ÜCRETSİZ ARAÇ MERKEZİ ==================== -->
+    <section id="view-tools" class="view" aria-labelledby="tools-heading">
+      <div class="board-top">
+        <div>
+          <h2 id="tools-heading" class="section-heading">Ücretsiz Araç Merkezi</h2>
+          <p class="panel-meta">Sıfır ekstra maliyetle yerel + bulut AI üretim kısayolları</p>
+        </div>
+      </div>
+
+      <div class="tools-grid">
+        <!-- 1. Hugging Face ZeroGPU Spaces -->
+        <article class="panel tool-card">
+          <div class="tool-head">
+            <span class="tag-pill">Ücretsiz Bulut GPU</span>
+            <h3 class="panel-title">Hugging Face ZeroGPU Spaces</h3>
+            <p class="panel-meta">Bilgisayar başında değilken veya hızlı denemeler için ücretsiz demo bağlantıları</p>
+          </div>
+          <ul class="resource-list">
+            <li>
+              <a href="https://huggingface.co/spaces/black-forest-labs/FLUX.1-dev" target="_blank" rel="noopener noreferrer" class="resource-link">
+                <div>
+                  <strong>FLUX.1-dev (Görsel Üretimi)</strong>
+                  <span>Yüksek detaylı fotogerçekçi ve stilize Siirt kareleri</span>
+                </div>
+                <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://huggingface.co/spaces/Wan-AI/Wan2.1" target="_blank" rel="noopener noreferrer" class="resource-link">
+                <div>
+                  <strong>Wan 2.1 (Görselden / Metinden Video)</strong>
+                  <span>Açık kaynak ücretsiz AI video hareketlendirme</span>
+                </div>
+                <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://huggingface.co/spaces/Lightricks/ltx-video-distilled" target="_blank" rel="noopener noreferrer" class="resource-link">
+                <div>
+                  <strong>LTX-Video Distilled (Hızlı Video)</strong>
+                  <span>Saniyeler içinde 9:16 kısa Reels klip denemeleri</span>
+                </div>
+                <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://huggingface.co/spaces/KwaiVGI/LivePortrait" target="_blank" rel="noopener noreferrer" class="resource-link">
+                <div>
+                  <strong>LivePortrait (Konuşan Maskot)</strong>
+                  <span>Büryan / Siirt Fıstığı maskotuna mimik ve dudak hareketi</span>
+                </div>
+                <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </article>
+
+        <!-- 2. Yerel ComfyUI Kontrol Listesi (RTX 5060 Ti 16GB VRAM) -->
+        <article class="panel tool-card">
+          <div class="tool-head">
+            <span class="tag-pill">RTX 5060 Ti 16GB VRAM</span>
+            <h3 class="panel-title">Yerel ComfyUI Workflow Kontrol Listesi</h3>
+            <p class="panel-meta">16GB VRAM için takılmadan yüksek kalite veren önerilen ayarlar</p>
+          </div>
+          <div class="checklist" id="comfy-checklist">
+            <!-- JS ile etkileşimli (localStorage) doldurulur -->
+          </div>
+          <div class="spec-note">
+            <strong>Önerilen Çözünürlük (9:16 Reels):</strong> <code>768 × 1344</code> veya <code>832 × 1472</code> · <strong>Sampler:</strong> <code>euler</code> · <strong>Scheduler:</strong> <code>simple</code> · <strong>Steps:</strong> <code>20–24</code> · <strong>CFG:</strong> <code>1.0</code> (Flux Guidance <code>3.5</code>)
+          </div>
+        </article>
+
+        <!-- 3. Gemini Ultra Üretim Adımları -->
+        <article class="panel tool-card tool-card-wide">
+          <div class="tool-head">
+            <span class="tag-pill">Hızlı Akış Rehberi</span>
+            <h3 class="panel-title">Gemini Ultra / Google Flow Üretim Adımları</h3>
+            <p class="panel-meta">Tek bir Reels içeriğini 5 dakikada yayına hazırlama rotası</p>
+          </div>
+          <ol class="step-guide">
+            <li>
+              <span class="step-num">1</span>
+              <div>
+                <strong>Görsel Üret (Imagen / Gemini Ultra):</strong> Stüdyo sekmesinden <em>Görsel Promptu</em>nu kopyala, <code>9:16 dikey</code> formatta 2–4 varyasyon üret ve en keskin Siirt karesini indir.
+              </div>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <div>
+                <strong>Hareketlendir (Google Flow / Veo veya Kling):</strong> Seçtiğin görseli yükle, <em>Video Hareket Promptu</em>nu yapıştır. Kamera hareketini yavaş ve sinematik tut (5–8 sn).
+              </div>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <div>
+                <strong>Kurgu &amp; Ses (CapCut):</strong> İlk 2 saniyeye <em>Reels Kancası</em>nı büyük okunaklı altyazı olarak ekle. Trend ses veya yerel enstrümantal fon müziği yerleştir.
+              </div>
+            </li>
+            <li>
+              <span class="step-num">4</span>
+              <div>
+                <strong>Paylaşım &amp; AI Etiketi:</strong> Instagram'da <em>Instagram Paketi</em>ni yapıştır, Gelişmiş Ayarlar altından <strong>"Yapay zeka bilgisi / AI etiketi"</strong> seçeneğini aktif et ve panoda <em>Paylaşıldı</em> olarak işaretle.
+              </div>
+            </li>
+          </ol>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobil Alt Navigasyon Çubuğu -->
+  <nav class="mobile-nav" aria-label="Mobil alt menü">
+    <button class="mobile-nav-btn active" data-view="studio" id="nav-mobile-studio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5L12 3z"/>
+      </svg>
+      <span>Stüdyo</span>
+    </button>
+    <button class="mobile-nav-btn" data-view="board" id="nav-mobile-board">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="4" width="7" height="16" rx="1.5"/>
+        <rect x="14" y="4" width="7" height="10" rx="1.5"/>
+      </svg>
+      <span>Pano <em id="board-count-mobile">(0)</em></span>
+    </button>
+    <button class="mobile-nav-btn" data-view="tools" id="nav-mobile-tools">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.2 2.2-2.8-2.8 2-2.4z"/>
+      </svg>
+      <span>Araçlar</span>
+    </button>
+  </nav>
+
+  <!-- Bildirim (Toast) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
