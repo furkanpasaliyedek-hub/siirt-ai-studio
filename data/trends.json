@@ -1,87 +1,87 @@
 {
-  "updated_at": "2026-12-25T08:48:37+03:00",
+  "updated_at": "2026-12-26T08:35:56+03:00",
   "source": "Google Trends Türkiye (RSS)",
   "status": "ok",
   "trends": [
     {
       "id": "trend-1",
-      "title": "doğu perinçek",
-      "traffic": "100+",
-      "category": "Gündem & Viral",
-      "published": "2026-12-25",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+      "title": "van hava durumu",
+      "traffic": "200+",
+      "category": "Doğa & Atmosfer",
+      "published": "2026-12-26",
+      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
       "id": "trend-2",
-      "title": "ümit akdağ",
+      "title": "jhon durán",
       "traffic": "100+",
       "category": "Gündem & Viral",
-      "published": "2026-12-25",
+      "published": "2026-12-26",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-3",
-      "title": "edremit hava durumu",
-      "traffic": "200+",
+      "title": "giresun hava durumu",
+      "traffic": "100+",
       "category": "Doğa & Atmosfer",
-      "published": "2026-12-25",
+      "published": "2026-12-26",
       "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
       "id": "trend-4",
-      "title": "25 aralık ne günü",
+      "title": "anayasa mahkemesi",
       "traffic": "100+",
       "category": "Gündem & Viral",
-      "published": "2026-12-25",
+      "published": "2026-12-26",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-5",
-      "title": "binyamin netanyahu",
-      "traffic": "500+",
+      "title": "wetter",
+      "traffic": "200+",
       "category": "Gündem & Viral",
-      "published": "2026-12-25",
+      "published": "2026-12-26",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-6",
-      "title": "öğretim üyesi",
-      "traffic": "200+",
-      "category": "Gündem & Viral",
-      "published": "2026-12-25",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
-    },
-    {
-      "id": "trend-7",
-      "title": "fethiye hava durumu",
-      "traffic": "200+",
+      "title": "hava durumu konya",
+      "traffic": "100+",
       "category": "Doğa & Atmosfer",
-      "published": "2026-12-25",
+      "published": "2026-12-26",
       "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
-      "id": "trend-8",
-      "title": "eğitim",
-      "traffic": "500+",
+      "id": "trend-7",
+      "title": "fındık",
+      "traffic": "100+",
       "category": "Gündem & Viral",
-      "published": "2026-12-25",
+      "published": "2026-12-26",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+    },
+    {
+      "id": "trend-8",
+      "title": "danilo",
+      "traffic": "100+",
+      "category": "Gündem & Viral",
+      "published": "2026-12-26",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-9",
-      "title": "izmir",
-      "traffic": "500+",
+      "title": "fon",
+      "traffic": "200+",
       "category": "Gündem & Viral",
-      "published": "2026-12-25",
+      "published": "2026-12-26",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-10",
-      "title": "hava durumu kayseri",
-      "traffic": "1000+",
-      "category": "Doğa & Atmosfer",
-      "published": "2026-12-25",
-      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
+      "title": "warriors - nuggets",
+      "traffic": "500+",
+      "category": "Gündem & Viral",
+      "published": "2026-12-26",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     }
   ]
 }
