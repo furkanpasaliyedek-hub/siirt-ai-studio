@@ -1,86 +1,86 @@
 {
-  "updated_at": "2026-12-26T08:35:56+03:00",
+  "updated_at": "2026-12-27T08:38:59+03:00",
   "source": "Google Trends Türkiye (RSS)",
   "status": "ok",
   "trends": [
     {
       "id": "trend-1",
-      "title": "van hava durumu",
-      "traffic": "200+",
-      "category": "Doğa & Atmosfer",
-      "published": "2026-12-26",
-      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
+      "title": "sergej jakirović",
+      "traffic": "100+",
+      "category": "Gündem & Viral",
+      "published": "2026-12-27",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-2",
-      "title": "jhon durán",
-      "traffic": "100+",
+      "title": "corona virüsü",
+      "traffic": "200+",
       "category": "Gündem & Viral",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-3",
-      "title": "giresun hava durumu",
-      "traffic": "100+",
-      "category": "Doğa & Atmosfer",
-      "published": "2026-12-26",
-      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
+      "title": "çılgın sayısal loto çekilişi",
+      "traffic": "2000+",
+      "category": "Gündem & Viral",
+      "published": "2026-12-27",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-4",
-      "title": "anayasa mahkemesi",
-      "traffic": "100+",
+      "title": "meteoroloji",
+      "traffic": "2000+",
       "category": "Gündem & Viral",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-5",
-      "title": "wetter",
+      "title": "türk hava yolları",
       "traffic": "200+",
-      "category": "Gündem & Viral",
-      "published": "2026-12-26",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
-    },
-    {
-      "id": "trend-6",
-      "title": "hava durumu konya",
-      "traffic": "100+",
       "category": "Doğa & Atmosfer",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
-      "id": "trend-7",
-      "title": "fındık",
-      "traffic": "100+",
+      "id": "trend-6",
+      "title": "wetter",
+      "traffic": "200+",
       "category": "Gündem & Viral",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+    },
+    {
+      "id": "trend-7",
+      "title": "akaryakıt",
+      "traffic": "5000+",
+      "category": "Doğa & Atmosfer",
+      "published": "2026-12-27",
+      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
       "id": "trend-8",
-      "title": "danilo",
-      "traffic": "100+",
-      "category": "Gündem & Viral",
-      "published": "2026-12-26",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+      "title": "deprem",
+      "traffic": "5000+",
+      "category": "Doğa & Atmosfer",
+      "published": "2026-12-27",
+      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
       "id": "trend-9",
-      "title": "fon",
-      "traffic": "200+",
+      "title": "elektrik tüketimi",
+      "traffic": "500+",
       "category": "Gündem & Viral",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-10",
-      "title": "warriors - nuggets",
-      "traffic": "500+",
+      "title": "giresun limanı",
+      "traffic": "200+",
       "category": "Gündem & Viral",
-      "published": "2026-12-26",
+      "published": "2026-12-27",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     }
   ]
