@@ -1,87 +1,87 @@
 {
-  "updated_at": "2026-12-27T08:38:59+03:00",
+  "updated_at": "2026-12-28T08:55:47+03:00",
   "source": "Google Trends Türkiye (RSS)",
   "status": "ok",
   "trends": [
     {
       "id": "trend-1",
-      "title": "sergej jakirović",
-      "traffic": "100+",
+      "title": "boşanma",
+      "traffic": "200+",
       "category": "Gündem & Viral",
-      "published": "2026-12-27",
+      "published": "2026-12-28",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-2",
-      "title": "corona virüsü",
-      "traffic": "200+",
-      "category": "Gündem & Viral",
-      "published": "2026-12-27",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+      "title": "ramazan bayramı ne zaman 2027",
+      "traffic": "2000+",
+      "category": "Gastronomi",
+      "published": "2026-12-28",
+      "siirt_angle": "Siirt Büryanı, Perde Pilavı veya Pervari balı üzerinden mizahi ya da iştah açıcı makro Reels kurgula."
     },
     {
       "id": "trend-3",
-      "title": "çılgın sayısal loto çekilişi",
-      "traffic": "2000+",
-      "category": "Gündem & Viral",
-      "published": "2026-12-27",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+      "title": "ömür usta dizisi 14 bölüm",
+      "traffic": "5000+",
+      "category": "Kültür & Sanat",
+      "published": "2026-12-28",
+      "siirt_angle": "Pixar 3D animasyon veya Dune sinematik estetiğiyle Siirt sokaklarına uyarla."
     },
     {
       "id": "trend-4",
-      "title": "meteoroloji",
-      "traffic": "2000+",
+      "title": "nuggets - pacers",
+      "traffic": "100+",
       "category": "Gündem & Viral",
-      "published": "2026-12-27",
+      "published": "2026-12-28",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-5",
-      "title": "türk hava yolları",
+      "title": "burs",
       "traffic": "200+",
-      "category": "Doğa & Atmosfer",
-      "published": "2026-12-27",
-      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
+      "category": "Gündem & Viral",
+      "published": "2026-12-28",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-6",
-      "title": "wetter",
+      "title": "grand theft auto vi",
       "traffic": "200+",
       "category": "Gündem & Viral",
-      "published": "2026-12-27",
+      "published": "2026-12-28",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-7",
-      "title": "akaryakıt",
-      "traffic": "5000+",
-      "category": "Doğa & Atmosfer",
-      "published": "2026-12-27",
-      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
+      "title": "tüketim",
+      "traffic": "200+",
+      "category": "Gündem & Viral",
+      "published": "2026-12-28",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-8",
-      "title": "deprem",
-      "traffic": "5000+",
+      "title": "kastamonu hava durumu",
+      "traffic": "100+",
       "category": "Doğa & Atmosfer",
-      "published": "2026-12-27",
+      "published": "2026-12-28",
       "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
       "id": "trend-9",
-      "title": "elektrik tüketimi",
-      "traffic": "500+",
+      "title": "spurs - hawks",
+      "traffic": "200+",
       "category": "Gündem & Viral",
-      "published": "2026-12-27",
+      "published": "2026-12-28",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-10",
-      "title": "giresun limanı",
+      "title": "van hava durumu",
       "traffic": "200+",
-      "category": "Gündem & Viral",
-      "published": "2026-12-27",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+      "category": "Doğa & Atmosfer",
+      "published": "2026-12-28",
+      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     }
   ]
 }
