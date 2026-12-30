@@ -1,86 +1,86 @@
 {
-  "updated_at": "2026-12-29T09:21:15+03:00",
+  "updated_at": "2026-12-30T08:48:36+03:00",
   "source": "Google Trends Türkiye (RSS)",
   "status": "ok",
   "trends": [
     {
       "id": "trend-1",
-      "title": "arabuluculuk ücret tarifesi 2027",
+      "title": "hans niemann",
       "traffic": "100+",
       "category": "Gündem & Viral",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-2",
-      "title": "çankırı haber",
+      "title": "alacabel tüneli",
       "traffic": "100+",
       "category": "Gündem & Viral",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-3",
-      "title": "erzincan hava durumu",
+      "title": "gayrimenkul yatırım ortaklığı",
       "traffic": "100+",
-      "category": "Doğa & Atmosfer",
-      "published": "2026-12-29",
-      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
+      "category": "Gündem & Viral",
+      "published": "2026-12-30",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-4",
-      "title": "nevşehir hava durumu",
+      "title": "semaglutid",
       "traffic": "100+",
-      "category": "Doğa & Atmosfer",
-      "published": "2026-12-29",
-      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
+      "category": "Gündem & Viral",
+      "published": "2026-12-30",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-5",
-      "title": "perşembe günü okullar yarım gün mü",
-      "traffic": "200+",
+      "title": "süt",
+      "traffic": "2000+",
       "category": "Gündem & Viral",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-6",
-      "title": "nuggets - timberwolves",
-      "traffic": "500+",
-      "category": "Gündem & Viral",
-      "published": "2026-12-29",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+      "title": "nevşehir hava durumu",
+      "traffic": "200+",
+      "category": "Doğa & Atmosfer",
+      "published": "2026-12-30",
+      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
       "id": "trend-7",
-      "title": "raptors - pelicans",
-      "traffic": "200+",
-      "category": "Gündem & Viral",
-      "published": "2026-12-29",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+      "title": "bayburt hava durumu",
+      "traffic": "1000+",
+      "category": "Doğa & Atmosfer",
+      "published": "2026-12-30",
+      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
       "id": "trend-8",
-      "title": "vincenzo italiano",
-      "traffic": "500+",
-      "category": "Gündem & Viral",
-      "published": "2026-12-29",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+      "title": "batman hava durumu",
+      "traffic": "200+",
+      "category": "Doğa & Atmosfer",
+      "published": "2026-12-30",
+      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
       "id": "trend-9",
-      "title": "kayseri hava durumu",
-      "traffic": "500+",
+      "title": "adıyaman hava durumu",
+      "traffic": "200+",
       "category": "Doğa & Atmosfer",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
       "id": "trend-10",
-      "title": "urfa hava durumu",
-      "traffic": "100+",
+      "title": "malatya hava durumu",
+      "traffic": "500+",
       "category": "Doğa & Atmosfer",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     }
   ]
