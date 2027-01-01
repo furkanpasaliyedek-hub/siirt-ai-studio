@@ -1,87 +1,87 @@
 {
-  "updated_at": "2026-12-31T08:48:34+03:00",
+  "updated_at": "2027-01-01T08:53:02+03:00",
   "source": "Google Trends Türkiye (RSS)",
   "status": "ok",
   "trends": [
     {
       "id": "trend-1",
-      "title": "son depremler",
-      "traffic": "2000+",
-      "category": "Doğa & Atmosfer",
-      "published": "2026-12-31",
-      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
+      "title": "ibrahim yumaklı",
+      "traffic": "100+",
+      "category": "Gündem & Viral",
+      "published": "2027-01-01",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-2",
-      "title": "kontrolmatik",
-      "traffic": "200+",
+      "title": "emniyet",
+      "traffic": "10000+",
       "category": "Gündem & Viral",
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-3",
-      "title": "енпф",
+      "title": "hisse",
       "traffic": "100+",
       "category": "Gündem & Viral",
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-4",
-      "title": "cnn türk",
-      "traffic": "100+",
+      "title": "engelli araç yeni düzenleme resmi gazete",
+      "traffic": "2000+",
       "category": "Gündem & Viral",
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-5",
-      "title": "akhisar deprem",
-      "traffic": "500+",
-      "category": "Doğa & Atmosfer",
-      "published": "2026-12-31",
-      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
+      "title": "habertürk",
+      "traffic": "200+",
+      "category": "Gündem & Viral",
+      "published": "2027-01-01",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-6",
-      "title": "jabari smith jr.",
-      "traffic": "100+",
+      "title": "petrol",
+      "traffic": "200+",
       "category": "Gündem & Viral",
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-7",
-      "title": "polis meslek eğitim merkezi",
-      "traffic": "200+",
+      "title": "thunder - heat",
+      "traffic": "100+",
       "category": "Gündem & Viral",
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-8",
-      "title": "smmm ücret tarifesi 2027",
-      "traffic": "1000+",
+      "title": "namaz vakitleri",
+      "traffic": "5000+",
       "category": "Gündem & Viral",
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-9",
-      "title": "yolcu uçağı",
+      "title": "izmir namaz",
       "traffic": "100+",
-      "category": "Seyahat",
-      "published": "2026-12-31",
-      "siirt_angle": "Siirt'in 6 ilçesini (Kurtalan, Pervari, Şirvan, Eruh, Baykan, Tillo) tanıtan hızlı geçişli rota videosu yap."
+      "category": "Gündem & Viral",
+      "published": "2027-01-01",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-10",
-      "title": "siirt hava durumu",
-      "traffic": "100+",
-      "category": "Doğa & Atmosfer",
-      "published": "2026-12-31",
-      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
+      "title": "galata köprüsü",
+      "traffic": "2000+",
+      "category": "Gündem & Viral",
+      "published": "2027-01-01",
+      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     }
   ]
 }
