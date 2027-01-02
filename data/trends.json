@@ -1,86 +1,86 @@
 {
-  "updated_at": "2027-01-01T08:53:02+03:00",
+  "updated_at": "2027-01-02T08:37:32+03:00",
   "source": "Google Trends Türkiye (RSS)",
   "status": "ok",
   "trends": [
     {
       "id": "trend-1",
-      "title": "ibrahim yumaklı",
-      "traffic": "100+",
+      "title": "iran",
+      "traffic": "1000+",
       "category": "Gündem & Viral",
-      "published": "2027-01-01",
+      "published": "2027-01-02",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-2",
-      "title": "emniyet",
-      "traffic": "10000+",
+      "title": "peşmerge",
+      "traffic": "100+",
       "category": "Gündem & Viral",
-      "published": "2027-01-01",
+      "published": "2027-01-02",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-3",
-      "title": "hisse",
+      "title": "hava durumu adana",
       "traffic": "100+",
-      "category": "Gündem & Viral",
-      "published": "2027-01-01",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+      "category": "Doğa & Atmosfer",
+      "published": "2027-01-02",
+      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
       "id": "trend-4",
-      "title": "engelli araç yeni düzenleme resmi gazete",
-      "traffic": "2000+",
-      "category": "Gündem & Viral",
-      "published": "2027-01-01",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+      "title": "alanya hava durumu",
+      "traffic": "200+",
+      "category": "Doğa & Atmosfer",
+      "published": "2027-01-02",
+      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
       "id": "trend-5",
-      "title": "habertürk",
-      "traffic": "200+",
-      "category": "Gündem & Viral",
-      "published": "2027-01-01",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+      "title": "osmaniye hava durumu",
+      "traffic": "100+",
+      "category": "Doğa & Atmosfer",
+      "published": "2027-01-02",
+      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
       "id": "trend-6",
-      "title": "petrol",
-      "traffic": "200+",
+      "title": "denizli",
+      "traffic": "100+",
       "category": "Gündem & Viral",
-      "published": "2027-01-01",
+      "published": "2027-01-02",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-7",
-      "title": "thunder - heat",
-      "traffic": "100+",
-      "category": "Gündem & Viral",
-      "published": "2027-01-01",
-      "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
+      "title": "erzurum hava durumu",
+      "traffic": "200+",
+      "category": "Doğa & Atmosfer",
+      "published": "2027-01-02",
+      "siirt_angle": "Botan Vadisi veya Delikli Taş üzerinde dramatik atmosfer ve sinematik drone açısıyla yorumla."
     },
     {
       "id": "trend-8",
-      "title": "namaz vakitleri",
-      "traffic": "5000+",
+      "title": "taşıt",
+      "traffic": "2000+",
       "category": "Gündem & Viral",
-      "published": "2027-01-01",
+      "published": "2027-01-02",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-9",
-      "title": "izmir namaz",
-      "traffic": "100+",
+      "title": "namaz saatleri",
+      "traffic": "100000+",
       "category": "Gündem & Viral",
-      "published": "2027-01-01",
+      "published": "2027-01-02",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     },
     {
       "id": "trend-10",
-      "title": "galata köprüsü",
+      "title": "ntv canlı",
       "traffic": "2000+",
       "category": "Gündem & Viral",
-      "published": "2027-01-01",
+      "published": "2027-01-02",
       "siirt_angle": "Bu trendi Siirt'in yerel kültürü veya konuşan maskot formatıyla 15 saniyelik kancalı Reels'e uyarla."
     }
   ]
